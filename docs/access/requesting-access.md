@@ -16,6 +16,16 @@ channel, ask them to confirm the approved process with the cluster
 administrators. Never send passwords, private keys, or tokens with an access
 request.
 
+### SSH key requirement
+
+Include an SSH public key with your access request. The matching private key must be protected by a strong, non-empty passphrase. For example, with OpenSSH, run `ssh-keygen -t ed25519` and enter a passphrase when prompted; do not leave it blank.
+
+Send only the complete public key line from your `.pub` file through the approved private account-request channel. Never send your private key or its passphrase. We will never ask you for either.
+
+Passphrase protection confirmed (do not enter the passphrase):
+
+Yes
+
 You should include the following information in the email message:
 
 ```
@@ -35,6 +45,10 @@ Your Email Address:
 Your Mobile Phone:
 Your ISR Room:
 Your ISR Phone Number:
+
+SSH Public Key (required; paste the complete line from your `.pub` file):
+
+<paste public key here>
 
 ...
 
