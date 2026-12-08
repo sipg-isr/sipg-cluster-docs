@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sipg-isr/sipg-cluster-docs/blob/main/docs/access/access-request.schema.json",
+  "title": "SIPg cluster access request fields",
+  "description": "Machine-readable field catalog for the access-request guidance. This file defines fields only; it is not an account registry and contains no request instances. Submit real requests only through the approved private route. Never commit request records or real personal data or SSH public keys to this public repository.",
+  "$comment": "The current access guidance explicitly marks the SSH public key as required. It does not specify whether every other listed field is mandatory; do not infer requiredness or collect additional fields without owner approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "supervisor": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Supervisor or sponsor information from the private request.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Supervisor name; personal data. Provide only through the approved private route."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Supervisor email address; personal data. Provide only through the approved private route."
+        }
+      }
+    },
+    "requester": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Requester information from the private request.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Requester name; personal data. Provide only through the approved private route."
+        },
+        "username": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Requested or existing account username. Requiredness and assignment rules are not specified by this schema."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Requester email address; personal data. Provide only through the approved private route."
+        },
+        "mobile_phone": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Requester mobile number; personal data. Provide only through the approved private route."
+        },
+        "isr_room": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Requester room information; personal data. Provide only through the approved private route."
+        },
+        "isr_phone_number": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Requester institutional phone number; personal data. Provide only through the approved private route."
+        }
+      }
+    },
+    "research_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Brief research group and intended-work context requested by the public guidance.",
+      "properties": {
+        "research_group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intended_work": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ssh_public_key": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "One complete public-key line from the requester's .pub file. Required by current guidance. Submit only through the approved private route. Never provide a private key or passphrase, and never place a real public key in this public repository."
+    }
+  },
+  "required": [
+    "ssh_public_key"
+  ]
+}
