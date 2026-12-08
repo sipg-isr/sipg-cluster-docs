@@ -54,10 +54,6 @@ SSH Public Key (required; paste the complete line from your `.pub` file):
 
 ```
 
-## Cluster Contacts
+## Machine-readable field catalog
 
-| Name | Role | Email |
-|---|---|---|
-| Francisco Mendia Vasconcelos | SysAdmin | francisco.vasconcelos.99@tecnico.ulisboa.pt |
-| Miguel Souza Dias | SysAdmin | miguel.souza.dias@tecnico.ulisboa.pt |
-| Francisco Maria Calisto | SysAdmin Coordinator | francisco.calisto@tecnico.ulisboa.pt |
+The [access-request schema](access-request.schema.json) describes the request fields and the requiredness explicitly stated in this guide. It is a field catalog, not an account registry. Submit real requests only through the approved private channel. Do not commit access-request records, personal details, or real SSH public keys to this public repository.
