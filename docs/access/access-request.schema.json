@@ -39,6 +39,11 @@
           "minLength": 1,
           "description": "Requested or existing account username. Requiredness and assignment rules are not specified by this schema."
         },
+        "github": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Requester GitHub information. Provide only through the approved private route."
+        },
         "email": {
           "type": "string",
           "format": "email",
