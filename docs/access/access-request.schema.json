@@ -80,7 +80,11 @@
       "type": "string",
       "minLength": 1,
       "pattern": "^[^\\r\\n]+$",
-      "description": "One complete public-key line from the requester's .pub file. Required by current guidance. Submit only through the approved private route. Never provide a private key or passphrase, and never place a real public key in this public repository."
+      "description": "One complete public-key line from the requester's .pub file. Required by current guidance. This field catalog does not validate public-key contents or establish that a value is a public key. Submit only through the approved private route. Never provide a private key or passphrase, and never place a real public key in this public repository."
+    },
+    "passphrase_protection_confirmed": {
+      "type": "boolean",
+      "description": "Confirmation that the matching private key is protected by a strong, non-empty passphrase. Do not provide the passphrase itself."
     }
   },
   "required": [

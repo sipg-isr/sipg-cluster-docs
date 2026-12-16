@@ -57,4 +57,4 @@ SSH Public Key (required; paste the complete line from your `.pub` file):
 
 ## Machine-readable field catalog
 
-The [access-request schema](access-request.schema.json) describes the request fields and the requiredness explicitly stated in this guide. It is a field catalog, not an account registry. Submit real requests only through the approved private channel. Do not commit access-request records, personal details, or real SSH public keys to this public repository.
+The [access-request schema](access-request.schema.json) describes the request fields and the requiredness explicitly stated in this guide. It is a field catalog, not an account registry, and does not validate SSH public-key contents. Submit real requests only through the approved private channel. Do not commit access-request records, personal details, or real SSH public keys to this public repository.
